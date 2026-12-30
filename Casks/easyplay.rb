@@ -10,5 +10,18 @@ cask "easyplay" do
   desc "Multi-platform open-source cinema media player, Stremio/Nuvio addon engine and IPTV"
   homepage "https://github.com/mjyoke1111/EasyPlay"
 
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
   app "easyPLAY.app"
+
+  zap trash: [
+    "~/Library/Application Support/easyPLAY",
+    "~/Library/Caches/app.easyplay.desktop",
+    "~/Library/Caches/app.easyplay.desktop.ShipIt",
+    "~/Library/Preferences/app.easyplay.desktop.plist",
+    "~/Library/Saved Application State/app.easyplay.desktop.savedState",
+  ]
 end
