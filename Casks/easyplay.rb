@@ -1,9 +1,9 @@
 cask "easyplay" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.12.1"
-  sha256 arm:   "9d3dbaad8a908b1ef2a46d7624657c0cbbd49449b27a2ca4e01fb6f01d078f7b",
-         intel: "222dcf97fbf5f8a3216bda013aaa4d6499a730012882401d16fb1cdb74996c0d"
+  version "3.12.2"
+  sha256 arm:   "ab377a01efe8f51b95d64dfbd13bdabd171a1dd0284928692c47646fcac9b9be",
+         intel: "1d462d7919f7385ff2481fc8925e4815a9be85da430db011af030fea9f2ca288"
 
   url "https://github.com/mjyoke1111/EasyPlay/releases/download/v#{version}/easyPLAY-#{version}-mac-#{arch}.dmg"
   name "easyPLAY"
